@@ -1,6 +1,6 @@
 ﻿{
-    "version":  "1.0.1",
-    "installerUrl":  "https://github.com/marsbrosenterprise-lab/MobileShopARC-releases/releases/download/v1.0.1/MobileShopARC-Setup-1.0.1.exe",
-    "sha256":  "193b7376ee790d8917a158d324dac66ed3146c5241b52279b56f24d173cfa8be",
-    "releaseNotes":  "Dashboard purchase totals now exclude cancelled purchases; improved cloud refresh and synchronization reliability."
+    "version":  "1.0.2",
+    "installerUrl":  "https://github.com/marsbrosenterprise-lab/MobileShopARC-releases/releases/download/v1.0.2/MobileShopARC-Setup-1.0.2.exe",
+    "sha256":  "6724e74b6b6525ea9059771446590e965732c37f421cb54e5f0975a8f90a6152",
+    "releaseNotes":  "Reliable cloud synchronization on login; improved refund protection and release packaging."
 }
