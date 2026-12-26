@@ -1,6 +1,6 @@
 ﻿{
-    "version":  "1.0.4",
-    "installerUrl":  "https://github.com/marsbrosenterprise-lab/MobileShopARC-releases/releases/download/v1.0.4/MobileShopARC-Setup-1.0.4.exe",
-    "sha256":  "dc36c5fb5aaebf6484ded130252fa844f440f39af51ec2a5f89f96c3bb6d932e",
-    "releaseNotes":  "Reliable silent update installation, automatic restart, and hidden scrollable navigation."
+    "version":  "1.0.5",
+    "installerUrl":  "https://github.com/marsbrosenterprise-lab/MobileShopARC-releases/releases/download/v1.0.5/MobileShopARC-Setup-1.0.5.exe",
+    "sha256":  "5d33618c3f57d834bbcf74de7a523124780bd9598156b58ea58c88a30218b865",
+    "releaseNotes":  "Reliable update restart, deferred update action, and scrollable sidebar navigation."
 }
