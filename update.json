@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.7",
-    "installerUrl":  "https://github.com/marsbrosenterprise-lab/MobileShopARC-releases/releases/download/v1.0.7/MobileShopARC-Setup-1.0.7.exe",
-    "sha256":  "b25bf10c0b10b9eac9e987d149eb542b513434b5503dac606c65dfe981107091",
+    "version":  "1.0.8",
+    "installerUrl":  "https://github.com/marsbrosenterprise-lab/MobileShopARC-releases/releases/download/v1.0.8/MobileShopARC-Setup-1.0.8.exe",
+    "sha256":  "79c0d604c479f4eb309eb0c9e4d28dae68afe0046fada0890582804bacb62539",
     "installerType":  "INNO",
-    "releaseNotes":  "Preserve in-progress sales and purchases, improve sidebar scrolling, responsive dashboard layout, strengthen Supabase sync and security, and improve updater status feedback."
+    "releaseNotes":  "Hybrid offline login continuity, synchronization review diagnostics, and safer background status refresh."
 }
