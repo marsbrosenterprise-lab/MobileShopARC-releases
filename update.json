@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.9",
-    "installerUrl":  "https://github.com/marsbrosenterprise-lab/MobileShopARC-releases/releases/download/v1.0.9/MobileShopARC-Setup-1.0.9.exe",
-    "sha256":  "474d465c44a21d114378500e25df3d7b2de8c669cb3163eb4a9b2fd3dd4f8b10",
+    "version":  "1.0.10",
+    "installerUrl":  "https://github.com/marsbrosenterprise-lab/MobileShopARC-releases/releases/download/v1.0.10/MobileShopARC-Setup-1.0.10.exe",
+    "sha256":  "5cffbff1862844e47e7e367023b18cf45e4cc18bdd498abf2505d163ee871185",
     "installerType":  "INNO",
-    "releaseNotes":  "Fix legacy hybrid login with pending local synchronization records and improve sync diagnostics."
+    "releaseNotes":  "Remove sidebar outer border, make module loading non-blocking, improve updater diagnostics and clarify sync recovery guidance."
 }
