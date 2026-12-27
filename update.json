@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.10",
-    "installerUrl":  "https://github.com/marsbrosenterprise-lab/MobileShopARC-releases/releases/download/v1.0.10/MobileShopARC-Setup-1.0.10.exe",
-    "sha256":  "5cffbff1862844e47e7e367023b18cf45e4cc18bdd498abf2505d163ee871185",
+    "version":  "1.0.11",
+    "installerUrl":  "https://github.com/marsbrosenterprise-lab/MobileShopARC-releases/releases/download/v1.0.11/MobileShopARC-Setup-1.0.11.exe",
+    "sha256":  "6db0458dace7853908a314b525847b53c724a1a293e84f23da6967bb4f23053d",
     "installerType":  "INNO",
-    "releaseNotes":  "Remove sidebar outer border, make module loading non-blocking, improve updater diagnostics and clarify sync recovery guidance."
+    "releaseNotes":  "Fix updater connection timeouts and keep the sidebar border hidden after theme refresh."
 }
