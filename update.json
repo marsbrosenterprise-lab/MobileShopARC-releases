@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.8",
-    "installerUrl":  "https://github.com/marsbrosenterprise-lab/MobileShopARC-releases/releases/download/v1.0.8/MobileShopARC-Setup-1.0.8.exe",
-    "sha256":  "79c0d604c479f4eb309eb0c9e4d28dae68afe0046fada0890582804bacb62539",
+    "version":  "1.0.9",
+    "installerUrl":  "https://github.com/marsbrosenterprise-lab/MobileShopARC-releases/releases/download/v1.0.9/MobileShopARC-Setup-1.0.9.exe",
+    "sha256":  "474d465c44a21d114378500e25df3d7b2de8c669cb3163eb4a9b2fd3dd4f8b10",
     "installerType":  "INNO",
-    "releaseNotes":  "Hybrid offline login continuity, synchronization review diagnostics, and safer background status refresh."
+    "releaseNotes":  "Fix legacy hybrid login with pending local synchronization records and improve sync diagnostics."
 }
