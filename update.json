@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.12",
-    "installerUrl":  "https://github.com/marsbrosenterprise-lab/MobileShopARC-releases/releases/download/v1.0.12/MobileShopARC-Setup-1.0.12.exe",
-    "sha256":  "e2a9e06cd9213cb3645e91709d37d0c25ebf6ffe714b4475ded1a42ad1d6a52a",
+    "version":  "1.0.13",
+    "installerUrl":  "https://github.com/marsbrosenterprise-lab/MobileShopARC-releases/releases/download/v1.0.13/MobileShopARC-Setup-1.0.13.exe",
+    "sha256":  "940137e8c56be8e874254dba0b05b1ca57e89511d8315d52f2493f15dbc47479",
     "installerType":  "INNO",
-    "releaseNotes":  "Use Windows-native verified HTTPS fallback for updater downloads and clear stale update-check state."
+    "releaseNotes":  "Fixed dashboard sales aggregation and invoice loading; dashboard totals now match the Sales workspace."
 }
