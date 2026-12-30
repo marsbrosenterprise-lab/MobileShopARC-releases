@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.19",
-    "installerUrl":  "https://github.com/marsbrosenterprise-lab/MobileShopARC-releases/releases/download/v1.0.19/MobileShopARC-Setup-1.0.19.exe",
-    "sha256":  "272a0c386995b765cbd5e073d0668a1b79515ebd1b44cbee4e06f4b89c1f6f66",
+    "version":  "1.0.20",
+    "installerUrl":  "https://github.com/marsbrosenterprise-lab/MobileShopARC-releases/releases/download/v1.0.20/MobileShopARC-Setup-1.0.20.exe",
+    "sha256":  "91214c0e44836dcc86682c4330857d6c6215deac23378cda4b9e477d187c0a68",
     "installerType":  "JPACKAGE",
-    "releaseNotes":  "HYBRID login now opens the last synchronized local workspace when a temporary cloud pull fails, while background synchronization retries."
+    "releaseNotes":  "Improved login feedback: stale credential errors clear when fields are edited, and entitlement failures now show the actual cloud-access cause."
 }
