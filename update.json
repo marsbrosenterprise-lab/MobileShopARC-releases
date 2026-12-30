@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.20",
-    "installerUrl":  "https://github.com/marsbrosenterprise-lab/MobileShopARC-releases/releases/download/v1.0.20/MobileShopARC-Setup-1.0.20.exe",
-    "sha256":  "91214c0e44836dcc86682c4330857d6c6215deac23378cda4b9e477d187c0a68",
+    "version":  "1.0.21",
+    "installerUrl":  "https://github.com/marsbrosenterprise-lab/MobileShopARC-releases/releases/download/v1.0.21/MobileShopARC-Setup-1.0.21.exe",
+    "sha256":  "545e689e499962405509988e231e671ba81ab690d62962be77bd4c1efbbf9b5a",
     "installerType":  "JPACKAGE",
-    "releaseNotes":  "Improved login feedback: stale credential errors clear when fields are edited, and entitlement failures now show the actual cloud-access cause."
+    "releaseNotes":  "Fixes packaged HYBRID login: UTF-8 desktop configuration is now read correctly, so valid Supabase users are no longer misclassified as LOCAL_ONLY."
 }
