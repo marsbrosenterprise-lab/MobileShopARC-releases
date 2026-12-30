@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.17",
-    "installerUrl":  "https://github.com/marsbrosenterprise-lab/MobileShopARC-releases/releases/download/v1.0.17/MobileShopARC-Setup-1.0.17.exe",
-    "sha256":  "0f53d09a9e4c821e45a8bd952609b9c1015e2cf6b1c0d77d6fada923e6169828",
+    "version":  "1.0.18",
+    "installerUrl":  "https://github.com/marsbrosenterprise-lab/MobileShopARC-releases/releases/download/v1.0.18/MobileShopARC-Setup-1.0.18.exe",
+    "sha256":  "ce0b794ee3d4c2a4a59e8273987e3a486de2bb2ac4bdb2feeea449a23c1a8b76",
     "installerType":  "JPACKAGE",
-    "releaseNotes":  "Inventory sync recovery: requeue blocked RLS operations after successful login."
+    "releaseNotes":  "HYBRID login now opens the last synchronized local workspace when a temporary cloud pull fails, while background synchronization retries."
 }
