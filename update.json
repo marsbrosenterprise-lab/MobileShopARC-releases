@@ -1,7 +1,7 @@
 {
     "version":  "1.0.18",
     "installerUrl":  "https://github.com/marsbrosenterprise-lab/MobileShopARC-releases/releases/download/v1.0.18/MobileShopARC-Setup-1.0.18.exe",
-    "sha256":  "ce0b794ee3d4c2a4a59e8273987e3a486de2bb2ac4bdb2feeea449a23c1a8b76",
+    "sha256":  "b70c329310604668db77a54545697f559fe2665fa96d323b8dc85fcd4c835ba6",
     "installerType":  "JPACKAGE",
     "releaseNotes":  "HYBRID login now opens the last synchronized local workspace when a temporary cloud pull fails, while background synchronization retries."
 }
