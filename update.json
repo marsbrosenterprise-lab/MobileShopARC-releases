@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.15",
-    "installerUrl":  "https://github.com/marsbrosenterprise-lab/MobileShopARC-releases/releases/download/v1.0.15/MobileShopARC-Setup-1.0.15.exe",
-    "sha256":  "7038642a23e580354ed59f2590e43f9b56dc4c4a3d5df70d3e56c90ce0073dd9",
+    "version":  "1.0.16",
+    "installerUrl":  "https://github.com/marsbrosenterprise-lab/MobileShopARC-releases/releases/download/v1.0.16/MobileShopARC-Setup-1.0.16.exe",
+    "sha256":  "e40d38c461e741c4c1d05c0b3888a4ad70eac6ca66f4555affae89be41a266dd",
     "installerType":  "INNO",
-    "releaseNotes":  "Fixed Windows launcher packaging by embedding the complete shaded production application JAR and Java runtime; also fixed dashboard sales aggregation and invoice loading."
+    "releaseNotes":  "Lifecycle sync hardening, safe business-data reset, and voided-expense/report fixes."
 }
