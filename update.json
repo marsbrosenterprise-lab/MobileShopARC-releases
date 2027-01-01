@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.21",
-    "installerUrl":  "https://github.com/marsbrosenterprise-lab/MobileShopARC-releases/releases/download/v1.0.21/MobileShopARC-Setup-1.0.21.exe",
-    "sha256":  "545e689e499962405509988e231e671ba81ab690d62962be77bd4c1efbbf9b5a",
-    "installerType":  "JPACKAGE",
-    "releaseNotes":  "Fixes packaged HYBRID login: UTF-8 desktop configuration is now read correctly, so valid Supabase users are no longer misclassified as LOCAL_ONLY."
+  "version": "1.0.22",
+  "installerUrl": "https://github.com/marsbrosenterprise-lab/MobileShopARC-releases/releases/download/v1.0.22/MobileShopARC-Setup-1.0.22.exe",
+  "sha256": "f14711cc36f7d4e530b4e90705b123b5cb286abcc29d776d3636a0da32a49a49",
+  "installerType": "JPACKAGE",
+  "releaseNotes": "Fixes HTTP 416 expenses synchronization pagination and improves login error details with HTTP status, reason, and copy support."
 }
