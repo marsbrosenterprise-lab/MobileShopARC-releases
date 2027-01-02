@@ -1,7 +1,7 @@
 {
-  "version": "1.0.22",
-  "installerUrl": "https://github.com/marsbrosenterprise-lab/MobileShopARC-releases/releases/download/v1.0.22/MobileShopARC-Setup-1.0.22.exe",
-  "sha256": "f14711cc36f7d4e530b4e90705b123b5cb286abcc29d776d3636a0da32a49a49",
-  "installerType": "JPACKAGE",
-  "releaseNotes": "Fixes HTTP 416 expenses synchronization pagination and improves login error details with HTTP status, reason, and copy support."
+    "version":  "1.0.26",
+    "installerUrl":  "https://github.com/marsbrosenterprise-lab/MobileShopARC-releases/releases/download/v1.0.26/MobileShopARC-Setup-1.0.26.exe",
+    "sha256":  "bf0a0fcadeb0c43125a29cc92f1615b94d13093c4794ccbf0572af5e88ad2c8e",
+    "installerType":  "JPACKAGE",
+    "releaseNotes":  "Reduces Supabase egress with a 15-minute inventory manifest check, skips unchanged full snapshots, and adds a daily full-pull guardrail."
 }
